@@ -3,22 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login - Ejercicio Miguel (v2)</title>
+    <title>Login - Ejercicio Miguel (v3 Final)</title>
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #121212; color: white; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
-        form { background: #1e1e1e; padding: 2.5rem; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.5); width: 320px; text-align: center; }
-        h2 { margin-bottom: 1.5rem; color: #007bff; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #121212; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        form { background: #1e1e1e; padding: 2.5rem; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.5); width: 320px; text-align: center; border-top: 4px solid #007bff; }
+        h2 { margin-bottom: 1.5rem; color: #007bff; font-size: 1.8rem; }
         .input-group { text-align: left; margin-bottom: 15px; }
         label { display: block; font-size: 0.8rem; margin-bottom: 5px; color: #bbb; }
-        input { width: 100%; padding: 12px; border-radius: 6px; border: 1px solid #333; background: #2b2b2b; color: white; box-sizing: border-box; transition: border 0.3s; }
-        input:focus { border-color: #007bff; outline: none; }
-        button { width: 100%; padding: 12px; border: none; border-radius: 6px; background: #007bff; color: white; font-weight: bold; cursor: pointer; transition: background 0.3s, transform 0.1s; }
-        button:hover { background: #0056b3; }
+        input { width: 100%; padding: 12px; border-radius: 6px; border: 1px solid #333; background: #2b2b2b; color: white; box-sizing: border-box; transition: all 0.3s ease; }
+        input:focus { border-color: #007bff; outline: none; background: #333; }
+        button { width: 100%; padding: 12px; border: none; border-radius: 6px; background: #007bff; color: white; font-weight: bold; cursor: pointer; transition: background 0.3s, transform 0.1s; margin-top: 10px; }
+        button:hover { background: #0056b3; box-shadow: 0 0 15px rgba(0, 123, 255, 0.4); }
         button:active { transform: scale(0.98); }
+        
+        footer { margin-top: 20px; text-align: center; color: #555; font-size: 0.75rem; line-height: 1.4; }
+        .author-name { color: #007bff; font-weight: bold; display: block; font-size: 0.85rem; }
     </style>
 </head>
 <body>
-    <form>
+    <form onsubmit="event.preventDefault(); alert('Login procesado para: Miguel Márquez');">
         <h2>Iniciar Sesión</h2>
         <div class="input-group">
             <label for="username">Nombre de Usuario</label>
@@ -30,5 +33,12 @@
         </div>
         <button type="submit">Ingresar al Sistema</button>
     </form>
+
+    <footer>
+        Desarrollado por:
+        <span class="author-name">Miguel Ángel Márquez Cabarcas</span>
+        miguel.marquez@cecar.edu.co <br>
+        © 2026 - Electiva Profesional en Ingeniería del Software
+    </footer>
 </body>
 </html>
